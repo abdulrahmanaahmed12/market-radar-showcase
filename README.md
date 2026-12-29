@@ -49,6 +49,9 @@ flowchart LR
     <td align="center"><img src="images/phone-en-overview.jpg" alt="Overview on a phone" width="260"><br>Phone</td>
     <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Goods detail in Arabic</td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="images/n8n-workflow.jpg" alt="Report workflow in n8n"><br>Monthly report workflow in n8n</td>
+  </tr>
 </table>
 
 ## Tech stack
