@@ -50,6 +50,9 @@ flowchart LR
     <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Goods detail in Arabic</td>
   </tr>
   <tr>
+    <td colspan="2"><img src="images/laptop-en-prices.jpg" alt="Consumer prices"><br>Consumer prices, change in a year</td>
+  </tr>
+  <tr>
     <td colspan="2"><img src="images/n8n-workflow.jpg" alt="Report workflow in n8n"><br>Monthly report workflow in n8n</td>
   </tr>
 </table>
@@ -63,4 +66,4 @@ flowchart LR
 
 ## Data
 
-Source: [data.gov.bh](https://www.data.gov.bh), Bahrain Open Data Portal. Trade figures are non-oil, January 2024 to October 2026. Screenshots were taken from a local copy.
+Source: [data.gov.bh](https://www.data.gov.bh), Bahrain Open Data Portal. Trade figures are non-oil, January 2024 to October 2026; consumer prices up to November 2026. Screenshots were taken from a local copy.
