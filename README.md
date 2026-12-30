@@ -14,6 +14,7 @@ Official trade figures are published as large tables that are hard to read. Furd
 ## Features
 
 - Imports, exports and re-exports by country or by goods, with suppliers, buyers and two-way comparison
+- A plain sentence at the top of Overview and Prices says what changed, worked out from the data
 - Unusual monthly changes, and consumer prices by group back to 2017
 - An Ask page that works as a conversation in Arabic or English: ready questions, follow-ups, explanations and printable reports, history kept on the device. Every figure is computed from the data; a written sentence with a number or cause that is not in the figures is rejected
 - Average price per kilo by country, cheapest first, and the months each product usually rises
