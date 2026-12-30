@@ -14,12 +14,12 @@ Official trade figures are published as large tables that are hard to read. Furd
 ## Features
 
 - Imports, exports and re-exports by country or by goods, with suppliers, buyers and two-way comparison
-- Unusual monthly changes and consumer price movement by group
+- Unusual monthly changes, and consumer prices by group back to 2017
 - Questions in plain Arabic or English; every figure is computed from the data, and unclear questions get no number
 - Average price per kilo by country, cheapest first, and the months each product usually rises
 - A monthly report and a year summary to print, open in Excel, copy, or produce with an n8n workflow
 - Share any view as a link or a picture
-- A saved list with a ready n8n alert that writes a Gmail draft when an item moves sharply
+- A saved list on your device, with an optional n8n alert for advanced users that writes a Gmail draft when an item moves sharply
 - A one-tap problem report, with an optional note and photo
 - Daily data check that keeps the previous figures if an update looks wrong
 
