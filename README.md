@@ -17,7 +17,12 @@ Official trade figures are published as large tables that are hard to read. Furd
 - A plain sentence at the top of Overview and Prices says what changed, worked out from the data
 - Unusual monthly changes, and consumer prices by group back to 2017
 - An Ask page that works as a conversation in Arabic or English: ready questions, follow-ups, explanations and printable reports, history kept on the device. Every figure is computed from the data; a written sentence with a number or cause that is not in the figures is rejected
-- Average price per kilo by country, cheapest first, and the months each product usually rises
+- Search any good or country from the first page, by everyday name, in either language
+- A page for every good (suppliers, price per kilo, season) and for every country (both directions, month by month), to print, share or download
+- What rose, what fell, what is new and what stopped, by goods or by country
+- One picture of what changed this month, ready to send
+- Opens with the last figures when there is no network
+- Average price per kilo by country by country, cheapest first, and the months each product usually rises
 - A monthly report and a year summary to print, open in Excel, copy, or produce with an n8n workflow
 - Share any view as a link or a picture
 - A saved list on your device, with an optional n8n alert for advanced users that writes a Gmail draft when an item moves sharply
@@ -43,6 +48,22 @@ flowchart LR
     <td><img src="images/laptop-ar-overview.jpg" alt="Overview in Arabic"><br>The same page in Arabic</td>
   </tr>
   <tr>
+    <td><img src="images/laptop-en-search.jpg" alt="Search on the first page"><br>Search a good or a country</td>
+    <td><img src="images/laptop-ar-search.jpg" alt="Search on the first page in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-country.jpg" alt="Country page"><br>Trade with one country</td>
+    <td><img src="images/laptop-ar-country.jpg" alt="Country page in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-movers.jpg" alt="What rose and fell"><br>What rose and what fell</td>
+    <td><img src="images/laptop-ar-movers.jpg" alt="What rose and fell in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-good.jpg" alt="Page for one good"><br>One page per good</td>
+    <td><img src="images/laptop-ar-good.jpg" alt="Page for one good in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
     <td><img src="images/laptop-en-trade.jpg" alt="Trade by goods"><br>Goods and who supplies them</td>
     <td><img src="images/laptop-ar-trade.jpg" alt="Trade by goods in Arabic"><br>Trade page in Arabic</td>
   </tr>
@@ -66,6 +87,11 @@ flowchart LR
     <td align="center"><img src="images/phone-en-overview.jpg" alt="Overview on a phone" width="260"><br>Phone</td>
     <td align="center"><img src="images/phone-ar-overview.jpg" alt="Overview on a phone in Arabic" width="260"><br>Phone, Arabic</td>
     <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Price per kilo on a phone, Arabic</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/phone-en-country.jpg" alt="Country page on a phone" width="260"><br>A country on a phone</td>
+    <td align="center"><img src="images/phone-ar-search.jpg" alt="Search on a phone in Arabic" width="260"><br>Search, Arabic</td>
+    <td align="center"><img src="images/phone-ar-movers.jpg" alt="What rose and fell on a phone" width="260"><br>What rose and fell, Arabic</td>
   </tr>
   <tr>
     <td align="center"><img src="images/phone-en-trade.jpg" alt="Goods detail on a phone" width="260"><br>Price per kilo on a phone</td>
