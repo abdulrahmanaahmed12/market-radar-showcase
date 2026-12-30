@@ -68,6 +68,10 @@ flowchart LR
     <td align="center"><img src="images/phone-ar-feedback.jpg" alt="Problem report on a phone in Arabic" width="260"><br>Report a problem, Arabic</td>
   </tr>
   <tr>
+    <td align="center"><img src="images/phone-en-list.jpg" alt="Choosing what to compare on a phone" width="260"><br>Choose what to compare</td>
+    <td align="center"><img src="images/phone-ar-list.jpg" alt="Choosing what to compare on a phone in Arabic" width="260"><br>The same in Arabic</td>
+  </tr>
+  <tr>
     <td colspan="2"><img src="images/laptop-en-prices.jpg" alt="Consumer prices"><br>Consumer prices, change in a year</td>
   </tr>
   <tr>
