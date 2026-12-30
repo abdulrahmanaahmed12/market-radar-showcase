@@ -1,4 +1,4 @@
-# Market Radar
+# Furda / فرضة
 
 > Bahrain's non-oil trade and consumer prices, month by month, in English and Arabic.
 
@@ -9,7 +9,7 @@
 
 ## Overview
 
-Official trade figures are published as large tables that are hard to read. Market Radar turns them into a dashboard: what Bahrain imports and exports, who it trades with, and what changed this month.
+Official trade figures are published as large tables that are hard to read. Furda turns them into a dashboard: what Bahrain imports and exports, who it trades with, and what changed this month.
 
 ## Features
 
@@ -47,6 +47,7 @@ flowchart LR
   </tr>
   <tr>
     <td align="center"><img src="images/phone-en-overview.jpg" alt="Overview on a phone" width="260"><br>Phone</td>
+    <td align="center"><img src="images/phone-ar-overview.jpg" alt="Overview on a phone in Arabic" width="260"><br>Phone, Arabic</td>
     <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Goods detail in Arabic</td>
   </tr>
   <tr>
