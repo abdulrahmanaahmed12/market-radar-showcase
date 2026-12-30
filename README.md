@@ -16,7 +16,11 @@ Official trade figures are published as large tables that are hard to read. Furd
 - Imports, exports and re-exports by country or by goods, with suppliers, buyers and two-way comparison
 - Unusual monthly changes and consumer price movement by group
 - Questions in plain Arabic or English; every figure is computed from the data, and unclear questions get no number
-- A monthly report to print, open in Excel, copy, or produce with an n8n workflow
+- Average price per kilo by country, cheapest first, and the months each product usually rises
+- A monthly report and a year summary to print, open in Excel, copy, or produce with an n8n workflow
+- Share any view as a link or a picture
+- A saved list with a ready n8n alert that writes a Gmail draft when an item moves sharply
+- A one-tap problem report, with an optional note and photo
 - Daily data check that keeps the previous figures if an update looks wrong
 
 ## How it works
@@ -42,13 +46,26 @@ flowchart LR
     <td><img src="images/laptop-ar-trade.jpg" alt="Trade by goods in Arabic"><br>Trade page in Arabic</td>
   </tr>
   <tr>
+    <td><img src="images/laptop-en-suppliers.jpg" alt="Price per kilo by country"><br>Who supplies it cheapest, and its season</td>
+    <td><img src="images/laptop-ar-suppliers.jpg" alt="Price per kilo by country in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-year.jpg" alt="Year summary"><br>The year in one page</td>
+    <td><img src="images/laptop-ar-year.jpg" alt="Year summary in Arabic"><br>Year summary in Arabic</td>
+  </tr>
+  <tr>
     <td><img src="images/laptop-en-ask.jpg" alt="Question box"><br>Ask about the numbers</td>
     <td><img src="images/laptop-ar-ask.jpg" alt="Question box in Arabic"><br>Ask in Arabic</td>
   </tr>
   <tr>
     <td align="center"><img src="images/phone-en-overview.jpg" alt="Overview on a phone" width="260"><br>Phone</td>
     <td align="center"><img src="images/phone-ar-overview.jpg" alt="Overview on a phone in Arabic" width="260"><br>Phone, Arabic</td>
-    <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Goods detail in Arabic</td>
+    <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Price per kilo on a phone, Arabic</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/phone-en-trade.jpg" alt="Goods detail on a phone" width="260"><br>Price per kilo on a phone</td>
+    <td align="center"><img src="images/phone-en-feedback.jpg" alt="Problem report on a phone" width="260"><br>Report a problem</td>
+    <td align="center"><img src="images/phone-ar-feedback.jpg" alt="Problem report on a phone in Arabic" width="260"><br>Report a problem, Arabic</td>
   </tr>
   <tr>
     <td colspan="2"><img src="images/laptop-en-prices.jpg" alt="Consumer prices"><br>Consumer prices, change in a year</td>
@@ -63,8 +80,10 @@ flowchart LR
 - TypeScript for the dashboard and the server
 - Python for building and checking the data
 - Cloudflare Workers and Durable Objects
-- n8n for the report workflow
+- n8n for the report and alert workflows
 
 ## Data
 
 Source: [data.gov.bh](https://www.data.gov.bh), Bahrain Open Data Portal. Trade figures are non-oil, January 2024 to October 2026; consumer prices up to November 2026. Screenshots were taken from a local copy.
+
+Live: [furda.abdulrahmanbh.com](https://furda.abdulrahmanbh.com)
