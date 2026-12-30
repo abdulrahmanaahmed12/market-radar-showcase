@@ -15,7 +15,7 @@ Official trade figures are published as large tables that are hard to read. Furd
 
 - Imports, exports and re-exports by country or by goods, with suppliers, buyers and two-way comparison
 - Unusual monthly changes, and consumer prices by group back to 2017
-- Questions in plain Arabic or English; every figure is computed from the data, and unclear questions get no number
+- An Ask page that works as a conversation in Arabic or English: ready questions, follow-ups, explanations and printable reports, history kept on the device. Every figure is computed from the data; a written sentence with a number or cause that is not in the figures is rejected
 - Average price per kilo by country, cheapest first, and the months each product usually rises
 - A monthly report and a year summary to print, open in Excel, copy, or produce with an n8n workflow
 - Share any view as a link or a picture
@@ -54,8 +54,12 @@ flowchart LR
     <td><img src="images/laptop-ar-year.jpg" alt="Year summary in Arabic"><br>Year summary in Arabic</td>
   </tr>
   <tr>
-    <td><img src="images/laptop-en-ask.jpg" alt="Question box"><br>Ask about the numbers</td>
-    <td><img src="images/laptop-ar-ask.jpg" alt="Question box in Arabic"><br>Ask in Arabic</td>
+    <td><img src="images/laptop-en-ask.jpg" alt="Ask page"><br>Ask about the numbers</td>
+    <td><img src="images/laptop-ar-ask.jpg" alt="Ask page in Arabic"><br>Ask in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/phone-en-ask.jpg" width="260" alt="Ask page on a phone"><br>Ready questions on a phone</td>
+    <td><img src="images/phone-ar-ask.jpg" width="260" alt="Ask page on a phone in Arabic"><br>The same in Arabic</td>
   </tr>
   <tr>
     <td align="center"><img src="images/phone-en-overview.jpg" alt="Overview on a phone" width="260"><br>Phone</td>
