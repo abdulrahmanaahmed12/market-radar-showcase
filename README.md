@@ -30,7 +30,9 @@ Official trade figures are published as large tables that are hard to read. Furd
 - Share any view as a link or a picture
 - A saved list on your device, with an optional n8n alert for advanced users that writes a Gmail draft when an item moves sharply
 - A one-tap problem report, with an optional note and photo
-- Daily data check that keeps the previous figures if an update looks wrong
+- Daily data check: if an update looks wrong, or an old figure changed, the published figures stay until the change is confirmed
+- A log of every new or changed figure, old value beside new, and a feed of new figures (RSS)
+- Opens from the phone home screen with its own icon; every page is checked for accessibility
 
 ## How it works
 
