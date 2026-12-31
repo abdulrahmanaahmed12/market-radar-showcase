@@ -25,7 +25,7 @@ Official trade figures are published as large tables that are hard to read. Furd
 - What rose, what fell, what is new and what stopped, by goods or by country
 - One picture of what changed this month, ready to send
 - Opens with the last figures when there is no network
-- Average price per kilo by country by country, cheapest first, and the months each product usually rises
+- Average price per kilo by country, cheapest first, and the months each product usually rises
 - A monthly report and a year summary to print, open in Excel, copy, or produce with an n8n workflow
 - Share any view as a link or a picture
 - A saved list on your device, with an optional n8n alert for advanced users that writes a Gmail draft when an item moves sharply
@@ -83,10 +83,6 @@ flowchart LR
     <td><img src="images/laptop-ar-trade.jpg" alt="Trade by goods in Arabic"><br>Trade page in Arabic</td>
   </tr>
   <tr>
-    <td><img src="images/laptop-en-suppliers.jpg" alt="Price per kilo by country"><br>Who supplies it cheapest, and its season</td>
-    <td><img src="images/laptop-ar-suppliers.jpg" alt="Price per kilo by country in Arabic"><br>The same in Arabic</td>
-  </tr>
-  <tr>
     <td><img src="images/laptop-en-year.jpg" alt="Year summary"><br>The year in one page</td>
     <td><img src="images/laptop-ar-year.jpg" alt="Year summary in Arabic"><br>Year summary in Arabic</td>
   </tr>
@@ -101,7 +97,7 @@ flowchart LR
   <tr>
     <td align="center"><img src="images/phone-en-overview.jpg" alt="Overview on a phone" width="260"><br>Phone</td>
     <td align="center"><img src="images/phone-ar-overview.jpg" alt="Overview on a phone in Arabic" width="260"><br>Phone, Arabic</td>
-    <td align="center"><img src="images/phone-ar-trade.jpg" alt="Goods detail on a phone" width="260"><br>Price per kilo on a phone, Arabic</td>
+    <td align="center"><img src="images/phone-ar-good.jpg" alt="Page for one good on a phone in Arabic" width="260"><br>One good, Arabic</td>
   </tr>
   <tr>
     <td align="center"><img src="images/phone-en-country.jpg" alt="Country page on a phone" width="260"><br>A country on a phone</td>
@@ -109,13 +105,14 @@ flowchart LR
     <td align="center"><img src="images/phone-ar-movers.jpg" alt="What rose and fell on a phone" width="260"><br>What rose and fell, Arabic</td>
   </tr>
   <tr>
-    <td align="center"><img src="images/phone-en-trade.jpg" alt="Goods detail on a phone" width="260"><br>Price per kilo on a phone</td>
+    <td align="center"><img src="images/phone-en-good.jpg" alt="Page for one good on a phone" width="260"><br>One good on a phone</td>
     <td align="center"><img src="images/phone-en-feedback.jpg" alt="Problem report on a phone" width="260"><br>Report a problem</td>
     <td align="center"><img src="images/phone-ar-feedback.jpg" alt="Problem report on a phone in Arabic" width="260"><br>Report a problem, Arabic</td>
   </tr>
   <tr>
-    <td align="center"><img src="images/phone-en-list.jpg" alt="Choosing what to compare on a phone" width="260"><br>Choose what to compare</td>
-    <td align="center"><img src="images/phone-ar-list.jpg" alt="Choosing what to compare on a phone in Arabic" width="260"><br>The same in Arabic</td>
+    <td align="center"><img src="images/phone-en-report.jpg" alt="Monthly report on a phone" width="260"><br>Monthly report</td>
+    <td align="center"><img src="images/phone-en-year.jpg" alt="Year summary on a phone" width="260"><br>Year summary</td>
+    <td align="center"><img src="images/phone-ar-report.jpg" alt="Monthly report on a phone in Arabic" width="260"><br>Monthly report, Arabic</td>
   </tr>
   <tr>
     <td colspan="2"><img src="images/laptop-en-prices.jpg" alt="Consumer prices"><br>Consumer prices, change in a year</td>
