@@ -19,6 +19,9 @@ Official trade figures are published as large tables that are hard to read. Furd
 - An Ask page that works as a conversation in Arabic or English: ready questions, follow-ups, explanations and printable reports, history kept on the device. Every figure is computed from the data; a written sentence with a number or cause that is not in the figures is rejected
 - Search any good or country from the first page, by everyday name, in either language
 - A page for every good (suppliers, price per kilo, season) and for every country (both directions, month by month), to print, share or download
+- Which large imports lean on one country, and who started or stopped supplying a good
+- What an amount from an earlier month is worth today, from the official price index
+- A button on each chart that says what it compares, in which unit and how to read it
 - What rose, what fell, what is new and what stopped, by goods or by country
 - One picture of what changed this month, ready to send
 - Opens with the last figures when there is no network
@@ -62,6 +65,18 @@ flowchart LR
   <tr>
     <td><img src="images/laptop-en-good.jpg" alt="Page for one good"><br>One page per good</td>
     <td><img src="images/laptop-ar-good.jpg" alt="Page for one good in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-depend.jpg" alt="One-country goods"><br>Imports that lean on one country</td>
+    <td><img src="images/laptop-ar-depend.jpg" alt="One-country goods in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-chart-explained.jpg" alt="Chart explanation"><br>Every chart says how to read it</td>
+    <td><img src="images/laptop-ar-chart-explained.jpg" alt="Chart explanation in Arabic"><br>The same in Arabic</td>
+  </tr>
+  <tr>
+    <td><img src="images/laptop-en-about.jpg" alt="About page"><br>The idea and the features</td>
+    <td><img src="images/laptop-ar-about.jpg" alt="About page in Arabic"><br>The same in Arabic</td>
   </tr>
   <tr>
     <td><img src="images/laptop-en-trade.jpg" alt="Trade by goods"><br>Goods and who supplies them</td>
@@ -119,6 +134,6 @@ flowchart LR
 
 ## Data
 
-Source: [data.gov.bh](https://www.data.gov.bh), Bahrain Open Data Portal. Trade figures are non-oil, January 2024 to October 2026; consumer prices up to November 2026. Screenshots were taken from a local copy.
+Source: [data.gov.bh](https://www.data.gov.bh), Bahrain Open Data Portal. Trade figures are non-oil, from January 2024; consumer prices from 2017. The site picks up each new month by itself.
 
 Live: [furda.abdulrahmanbh.com](https://furda.abdulrahmanbh.com)
