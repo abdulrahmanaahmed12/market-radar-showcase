@@ -16,7 +16,7 @@ Official trade figures are published as large tables that are hard to read. Furd
 - Imports, exports and re-exports by country or by goods, with suppliers, buyers and two-way comparison
 - A plain sentence at the top of Overview and Prices says what changed, worked out from the data
 - Unusual monthly changes, and consumer prices by group back to 2017
-- An Ask page that works as a conversation in Arabic or English: ready questions, follow-ups, explanations and printable reports, history kept on the device. Every figure is computed from the data; a written sentence with a number or cause that is not in the figures is rejected
+- An Ask page that works as a conversation in Arabic or English: ready questions, follow-ups, two questions in one message, explanations and printable reports, history kept on the device. Every figure is computed from the data; a written sentence with a number or cause that is not in the figures is rejected
 - Search any good or country from the first page, by everyday name, in either language
 - A page for every good (suppliers, price per kilo, season) and for every country (both directions, month by month), to print, share or download
 - Which large imports lean on one country, and who started or stopped supplying a good
